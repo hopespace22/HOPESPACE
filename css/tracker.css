@@ -1,0 +1,43 @@
+/* HOPE SPACE — Halaman Worksheet & Progress Tracker (tambahan; memakai komponen yang sudah ada) */
+.msum { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.mcard { display: flex; flex-direction: column; gap: 6px; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; color: var(--ink); transition: border-color .2s, transform .2s; }
+.mcard:hover { border-color: var(--lilac-400); transform: translateY(-2px); }
+.mcard b { color: var(--purple-700); font-size: .85rem; }
+.mcard span { font-size: .84rem; color: var(--ink-soft); }
+.mcard.is-done { background: var(--lilac-100); border-color: var(--lilac-300); }
+.mcard .mini { height: 6px; border-radius: 999px; background: var(--lilac-100); overflow: hidden; }
+.mcard .mini i { display: block; height: 100%; background: var(--purple-600); border-radius: 999px; transition: width .3s; }
+
+.trk { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+.trk h3 { font-size: 1rem; color: var(--purple-700); margin-top: 8px; }
+.trk__row { display: flex; align-items: center; gap: 12px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; }
+.trk__ico { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: .8rem; font-style: normal; background: var(--lilac-100); color: var(--purple-700); }
+.trk__row.is-done .trk__ico { background: var(--purple-600); color: #fff; }
+.trk__txt { flex: 1; min-width: 0; font-weight: 600; font-size: .94rem; }
+.trk__txt small { display: block; font-weight: 500; color: var(--ink-soft); font-size: .8rem; }
+.trk__row a { font-size: .85rem; font-weight: 600; color: var(--purple-700); white-space: nowrap; }
+
+.wslist { display: flex; flex-direction: column; gap: 12px; }
+.wsc { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.wsc.is-done { border-color: var(--lilac-300); }
+.wsc__head { width: 100%; font: inherit; text-align: left; cursor: pointer; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 16px 18px; background: transparent; border: 0; color: var(--ink); }
+.wsc__head:hover { background: var(--lilac-50); }
+.wsc__title { flex: 1; min-width: 180px; font-family: var(--font-head); font-size: 1.1rem; font-weight: 500; }
+.wsc__title small { display: block; font-family: var(--font-body); font-size: .8rem; color: var(--ink-soft); }
+.wsc__chev { transition: transform .2s; color: var(--purple-600); }
+.wsc__head[aria-expanded="true"] .wsc__chev { transform: rotate(180deg); }
+.wsc.is-done .status { background: var(--purple-600); color: #fff; }
+.wsc__body { padding: 4px 18px 18px; display: flex; flex-direction: column; gap: 16px; border-top: 1px solid var(--line); }
+.wsc__body[hidden] { display: none; }
+.wsc__body .field { margin-top: 12px; }
+.wsc__foot { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.wsc__foot .ws__status { flex: 1; }
+.pcards .pcard { width: 100%; }
+.wsc__body .pcards { margin-top: 12px; }
+
+@media (max-width: 760px) {
+  .msum { grid-template-columns: repeat(2, 1fr); }
+  .trk__row { flex-wrap: wrap; }
+}
+.progress__text { min-width: 0; }
+#progText { white-space: normal; }

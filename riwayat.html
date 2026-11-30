@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riwayat Pengisian | HOPE SPACE</title>
+  <meta name="description" content="Riwayat pengisian HOPE SPACE: lihat kembali hasil setiap pengisian yang sudah kamu selesaikan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/user.css">
+  <link rel="stylesheet" href="css/hasil.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="top">
+    <div class="container navbar__inner">
+      <a href="index.html" class="logo" aria-label="HOPE SPACE beranda">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="16" fill="#E6DDF8"/>
+          <path d="M16 24V15" stroke="#6F5AB0" stroke-width="2" stroke-linecap="round"/>
+          <path d="M16 16c0-4 2.5-6.5 7-6.5 0 4-2.6 6.5-7 6.5Z" fill="#8E78C9"/>
+          <path d="M16 18.5c0-3-2-5-5.5-5 0 3 2 5 5.5 5Z" fill="#B7A5E3"/>
+        </svg>
+        <span>HOPE <b>SPACE</b></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="index.html#hope-theory">Hope Theory</a>
+        <a href="index.html#modul">Modul</a>
+        <a href="pretest.html">Pretest</a>
+        <a href="posttest.html">Posttest</a>
+        <a href="hasil-akhir.html">Hasil Akhir</a>
+        <a href="riwayat.html" class="is-active" aria-current="page">Riwayat</a>
+        <a href="worksheet-tracker.html" class="btn btn--small">Dashboard</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container page-head__inner">
+        <span class="eyebrow">Hope Test · Riwayat</span>
+        <h1>Riwayat Pengisian</h1>
+        <div class="who"><span class="chip" id="whoChip">Peserta</span></div>
+        <p class="lead">Setiap kali kamu menyelesaikan seluruh rangkaian HOPE SPACE, hasilnya tersimpan di sini. Kamu bisa membuka kembali hasil tiap pengisian kapan saja.</p>
+      </div>
+    </section>
+
+    <section class="hs">
+      <div class="hs__wrap">
+
+        <div class="notice" id="progressNotice" hidden>
+          <span id="progressText"></span>
+          <a href="worksheet-tracker.html" class="btn btn--small btn--ghost">Lanjutkan di Dashboard</a>
+        </div>
+
+        <div class="empty" id="runsEmpty" hidden>
+          <h2>Belum ada riwayat pengisian</h2>
+          <p>Riwayat muncul setelah kamu menyelesaikan seluruh rangkaian HOPE SPACE sampai Posttest. Lanjutkan perjalananmu dari Dashboard.</p>
+          <a href="worksheet-tracker.html" class="btn">Ke Dashboard</a>
+        </div>
+
+        <div class="runs" id="runs"></div>
+
+        <div class="actions" id="histActions">
+          <a href="worksheet-tracker.html" class="btn">Kembali ke Dashboard</a>
+          <button type="button" class="btn btn--ghost" id="restartBtn" hidden>Isi Kembali HOPE SPACE</button>
+        </div>
+
+      </div>
+    </section>
+
+    <dialog class="dlg" id="restartDlg" aria-labelledby="dlgTitle">
+      <h2 id="dlgTitle">Isi kembali HOPE SPACE?</h2>
+      <p id="dlgText">Hasil pengisian ini sudah tersimpan di Riwayat Pengisian dan tidak akan dihapus.</p>
+      <p>Pengisian baru dimulai dari Pretest, dan progres modul dimulai dari awal.</p>
+      <p class="dlg__err" role="alert" hidden></p>
+      <div class="actions">
+        <button type="button" class="btn btn--ghost" data-cancel>Batal</button>
+        <button type="button" class="btn" data-confirm>Ya, mulai dari Pretest</button>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--footer"><span>HOPE <b>SPACE</b></span></a>
+        <p>Your future starts with hope.</p>
+        <p class="footer__contact">Kontak: <a href="mailto:hopespacee@gmail.com">hopespacee@gmail.com</a></p>
+      </div>
+      <nav class="footer__nav" aria-label="Navigasi footer">
+        <a href="index.html">Beranda</a>
+        <a href="index.html#hope-theory">Hope Theory</a>
+        <a href="index.html#modul">Modul</a>
+        <a href="pretest.html">Pretest</a>
+        <a href="posttest.html">Posttest</a>
+        <a href="hasil-akhir.html">Hasil Akhir</a>
+              <a href="worksheet-tracker.html">Dashboard</a>
+      </nav>
+      <p class="footer__disclaimer">HOPE SPACE adalah media promotif untuk refleksi dan pengembangan diri, bukan alat diagnosis atau pengganti layanan psikologi profesional.</p>
+    </div>
+    <div class="footer__bar">
+      <div class="container">
+        <span>© 2026 HOPE SPACE · Kelompok 3, Mata Kuliah Tele Asesmen dan Tele Intervensi</span>
+        <span>Fakultas Psikologi, Universitas Muhammadiyah Malang</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/user.js"></script>
+  <script src="js/runs.js"></script>
+  <script src="js/riwayat.js"></script>
+</body>
+</html>

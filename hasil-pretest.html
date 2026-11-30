@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hasil Pretest | HOPE SPACE</title>
+  <meta name="description" content="Hasil Pretest Harapan HOPE SPACE: gambaran deskriptif tujuan, cara, dan dorongan untuk refleksi dirimu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/user.css">
+  <link rel="stylesheet" href="css/hasil.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="top">
+    <div class="container navbar__inner">
+      <a href="index.html" class="logo" aria-label="HOPE SPACE beranda">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="16" fill="#E6DDF8"/>
+          <path d="M16 24V15" stroke="#6F5AB0" stroke-width="2" stroke-linecap="round"/>
+          <path d="M16 16c0-4 2.5-6.5 7-6.5 0 4-2.6 6.5-7 6.5Z" fill="#8E78C9"/>
+          <path d="M16 18.5c0-3-2-5-5.5-5 0 3 2 5 5.5 5Z" fill="#B7A5E3"/>
+        </svg>
+        <span>HOPE <b>SPACE</b></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="index.html#hope-theory">Hope Theory</a>
+        <a href="index.html#modul">Modul</a>
+        <a href="pretest.html" class="is-active" aria-current="page">Pretest</a>
+        <a href="riwayat.html">Riwayat</a>
+        <a href="worksheet-tracker.html" class="btn btn--small">Dashboard</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ JUDUL HALAMAN ============ -->
+    <section class="page-head">
+      <div class="container page-head__inner">
+        <span class="eyebrow">Hope Test · Pretest selesai</span>
+        <h1>Hasil Pretest</h1>
+        <div class="who">
+          <span class="chip" data-greet="Peserta: {nama}" data-greet-keep>Peserta</span>
+          <span class="chip chip--soft" id="runChip" hidden></span>
+        </div>
+        <p class="lead">Selamat, kamu sudah menyelesaikan asesmen awal HOPE SPACE. Berikut gambaran jawabanmu sebagai bahan refleksi sebelum memulai modul.</p>
+      </div>
+    </section>
+
+    <section class="hs">
+      <div class="hs__wrap">
+
+        <!-- Tampil bila belum ada data pretest -->
+        <div class="empty" id="resultEmpty" hidden>
+          <h2>Hasil belum tersedia</h2>
+          <p>Kami belum menemukan jawaban pretest di browser ini. Silakan selesaikan 12 pernyataan pretest terlebih dahulu.</p>
+          <a href="pretest.html" class="btn">Kerjakan Pretest</a>
+        </div>
+
+        <div id="resultContent" class="hs__content" hidden>
+
+          <!-- Skor total -->
+          <div class="hcard totalcard reveal">
+            <div class="ring" role="img" id="ringImg" aria-label="Skor total">
+              <svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring__track" cx="60" cy="60" r="52"/><circle class="ring__fill" id="ringFill" cx="60" cy="60" r="52"/></svg>
+              <div class="ring__num"><strong id="score-total">–</strong><span>dari 48</span></div>
+            </div>
+            <div class="totalcard__body">
+              <h2>Skor Total Harapan</h2>
+              <p>Jumlah skor dari 12 pernyataan, masing-masing dijawab pada skala 1–4. Rentang skor total adalah 12–48.</p>
+              <div class="hbar">
+                <div class="hbar__track" role="progressbar" aria-label="Skor total" aria-valuemin="12" aria-valuemax="48" aria-valuenow="12"><span class="hbar__fill" id="bar-total"></span></div>
+                <div class="hbar__scale"><span>12</span><span>48</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tiga aspek -->
+          <h2>Tiga aspek harapan</h2>
+          <p class="hs__sub">Hope Theory memandang harapan sebagai gabungan tiga hal yang saling berkaitan. Skor tiap aspek berkisar 4–16.</p>
+          <div class="aspects" id="aspects"></div>
+
+          <!-- Ringkasan deskriptif -->
+          <div class="hcard hcard--lilac summary reveal" id="summary">
+            <h2>Gambaran jawabanmu</h2>
+          </div>
+
+          <!-- Catatan interpretasi -->
+          <div class="note-box reveal">
+            <h2>Cara membaca hasilmu</h2>
+            <p>Hasil ini merupakan gambaran deskriptif dari jawabanmu saat ini dan digunakan sebagai bahan refleksi diri. Skor tidak menunjukkan diagnosis, penilaian klinis, maupun kategori psikologis tertentu, dan bukan penilaian baik atau buruk atas dirimu.</p>
+            <p>Instrumen ini belum diuji secara psikometrik pada siswa SMA, sehingga hasilnya perlu dibaca dengan hati-hati. Skor yang lebih besar hanya menunjukkan jawaban yang lebih banyak mengarah pada &ldquo;benar&rdquo; pada aspek tersebut.</p>
+          </div>
+
+          <div class="actions">
+            <a href="discover-your-hope.html" class="btn" id="startModule">Lanjut ke Modul 1</a>
+            <a href="pretest.html" class="btn btn--ghost">Kerjakan Ulang Pretest</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--footer"><span>HOPE <b>SPACE</b></span></a>
+        <p>Your future starts with hope.</p>
+        <p class="footer__contact">Kontak: <a href="mailto:hopespacee@gmail.com">hopespacee@gmail.com</a></p>
+      </div>
+      <nav class="footer__nav" aria-label="Navigasi footer">
+        <a href="index.html">Beranda</a>
+        <a href="index.html#hope-theory">Hope Theory</a>
+        <a href="index.html#modul">Modul</a>
+        <a href="pretest.html">Pretest</a>
+              <a href="worksheet-tracker.html">Dashboard</a>
+      </nav>
+      <p class="footer__disclaimer">HOPE SPACE adalah media promotif untuk refleksi dan pengembangan diri, bukan alat diagnosis atau pengganti layanan psikologi profesional.</p>
+    </div>
+    <div class="footer__bar">
+      <div class="container">
+        <span>© 2026 HOPE SPACE · Kelompok 3, Mata Kuliah Tele Asesmen dan Tele Intervensi</span>
+        <span>Fakultas Psikologi, Universitas Muhammadiyah Malang</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/user.js"></script>
+  <script src="js/runs.js"></script>
+  <script src="js/hasil-pretest.js"></script>
+</body>
+</html>
