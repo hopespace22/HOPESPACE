@@ -1,27 +1,66 @@
-# HOPE SPACE
+# HOPE SPACE 🌱
+### Temukan Harapanmu, Rancang Masa Depanmu!
 
-Buka `index.html` di browser. Data peserta disimpan di localStorage browser (tanpa server).
+**HOPE SPACE** merupakan platform edukatif berbasis website yang dirancang untuk membantu siswa SMA mengenali potensi diri, membangun harapan, menentukan tujuan, dan merancang langkah untuk mencapai masa depan yang diinginkan.
 
-```
-hope-space/
-├── index.html                  Landing page
-├── welcome.html                Identitas peserta
-├── worksheet-tracker.html      Dashboard
-├── pretest.html  hasil-pretest.html
-├── discover-your-hope.html     Modul 1
-├── set-goals-find-pathways.html  Modul 2 (PPT, video, infografis, SMART Goals, Goal Pathway Map, My Possible Pathways, Problem-Solving, My Next Step)
-├── build-your-agency.html      Modul 3 (PPT, video, infografis, My Strengths Worksheet, My Motivation Journal, Positive Self-Talk Cards)
-├── my-hope-journey.html        Modul 4 (PPT, video, infografis, Action Plan, Hope Journey Tracker, Goal Review, komitmen, penutup + evaluasi akhir)
-├── posttest.html  hasil-akhir.html
-├── riwayat.html                Riwayat pengisian
-├── assets/                     Modul 1: PPT (PDF), infografis Hope Theory (PDF + JPG)
-│                               Modul 2: PPT (PDF), video (MP4 + poster), infografis (PDF + JPG), 4 PDF lembar kerja
-│                               Modul 4: PPT (PDF), 3 PDF lembar kerja
-│                               Modul 4 juga: video Finding Your Way (MP4 + poster), infografis Pathways Thinking v2 (PDF + JPG)
-│                               Modul 3: PPT (PDF), video (MP4 + poster), infografis Agency Thinking (PDF + JPG),
-│                               PDF My Strengths Worksheet, My Motivation Journal, Positive Self-Talk Cards
-├── css/                        style, user, modul, tracker, hasil, resume, gemas (jarak + latar bergerak)
-├── js/                         main, user, config, runs (riwayat), resume (lanjutkan/mulai ulang), sync (Google Sheets), pretest, posttest, modul, tracker, hasil-*, riwayat
-└── google-sheets/              Code.gs + PETUNJUK.md (opsional: kirim hasil ke Google Sheets)
-```
-Kontak: hopespacee@gmail.com
+Website ini mengajak pengguna menjalani proses pengembangan harapan melalui aktivitas reflektif dan interaktif yang disusun secara bertahap.
+
+## ✨ Fitur Utama
+
+- **Welcome Page** — Pengenalan platform HOPE SPACE.
+- **Pre-Test** — Mengidentifikasi kondisi awal pengguna.
+- **Dashboard** — Pusat navigasi perjalanan pengguna.
+- **Discover Your Hope** — Mengenali diri, potensi, dan harapan.
+- **Set Your Goals and Find Your Pathways** — Menentukan tujuan dan menemukan strategi untuk mencapainya.
+- **Build Your Agency** — Membangun motivasi dan keyakinan untuk mengambil tindakan.
+- **Hasil dan Riwayat** — Melihat hasil serta riwayat pengisian aktivitas.
+
+## 🎯 Tujuan
+
+HOPE SPACE bertujuan untuk:
+1. Membantu siswa mengenali potensi dan harapan diri.
+2. Mendorong siswa menetapkan tujuan masa depan.
+3. Membantu siswa menemukan berbagai alternatif cara untuk mencapai tujuan.
+4. Membangun motivasi dan keyakinan dalam menghadapi tantangan.
+
+## 👥 Target Pengguna
+
+Siswa Sekolah Menengah Atas (SMA) yang ingin mengenali potensi diri, mengeksplorasi harapan, dan merencanakan masa depan.
+
+## 🛠️ Teknologi
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 🚀 Cara Menjalankan
+
+1. Clone repository ini:
+
+   ```bash
+   git clone https://github.com/hopespace22/HOPESPACE.git
+   ```
+
+2. Masuk ke folder proyek:
+
+   ```bash
+   cd HOPESPACE
+   ```
+
+3. Buka folder menggunakan Visual Studio Code.
+4. Jalankan `index.html` menggunakan Live Server atau browser.
+
+## 🌐 Akses Website
+
+**HOPE SPACE:** [Kunjungi Website](https://hopespace22.github.io/HOPESPACE/)
+
+## 📩 Kontak
+
+Email: hopespacee@gmail.com
+
+---
+
+<p align="center">
+  <b>HOPE SPACE</b><br>
+  <i>Every hope deserves a pathway, and every pathway begins with a step.</i>
+</p>
