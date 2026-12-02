@@ -1,0 +1,101 @@
+/* =========================================================
+   HOPE SPACE · Rapikan jarak + latar bergerak yang lucu
+   Dimuat paling akhir, hanya menimpa spasi dan menambah dekorasi.
+   ========================================================= */
+:root {
+  --sp-1: 8px; --sp-2: 12px; --sp-3: 16px; --sp-4: 24px; --sp-5: 32px; --sp-6: 48px;
+  
+}
+
+/* ---------- 1. Ritme jarak yang seragam ---------- */
+.section { padding: 88px 0; }
+.section__head { margin-bottom: 44px; gap: var(--sp-3); }
+.hero { padding: 64px 0 80px; }
+.hero__text { gap: 20px; }
+
+.page-head { padding: 56px 0 8px; }
+.page-head__inner { gap: var(--sp-3); }
+/* judul halaman modul sejajar persis dengan kartu di bawahnya */
+.page-head:has(+ .mod) .page-head__inner { width: min(820px, 100% - 48px); max-width: none; }
+.chips { gap: var(--sp-1); }
+
+.mod { gap: var(--sp-4); padding: var(--sp-4) 0 88px; }
+.journey { padding: var(--sp-2); gap: 6px; }
+.block { padding: 28px; gap: 14px; }
+.block h2 { margin-bottom: 2px; }
+.block h3 { margin-top: 2px; }
+.block__top { margin-bottom: 2px; }
+.block p + p { margin-top: 0; }
+.res { gap: var(--sp-2) var(--sp-3); margin-top: 2px; }
+.tabpanel { padding: 20px 22px; gap: var(--sp-2); }
+.pts { gap: var(--sp-1); }
+.instr { padding: 16px 20px; gap: var(--sp-2); }
+.ws { padding: 22px; gap: var(--sp-3); }
+.ws__grid { gap: var(--sp-3); }
+.ws--grid .field { padding: 16px; gap: 8px; }
+.complete { padding: 28px; }
+.pager { margin-top: var(--sp-2); }
+.footer__inner { padding-top: 48px; padding-bottom: 32px; }
+
+@media (max-width: 760px) {
+  .section { padding: 60px 0; }
+  .section__head { margin-bottom: 32px; }
+  .hero { padding: 40px 0 56px; }
+  .page-head { padding: 36px 0 4px; }
+  .mod { gap: var(--sp-3); padding-bottom: 72px; }
+  .block { padding: 20px 18px; gap: 12px; }
+  .ws { padding: 16px; }
+  .tabpanel { padding: 16px; }
+  .complete { padding: 22px 18px; }
+}
+
+/* ---------- 2. Latar bergerak yang lucu ---------- */
+.gemas { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.gemas__blob { position: absolute; border-radius: 50%; opacity: .55; will-change: transform; }
+.gemas__blob--1 { width: 46vmax; height: 46vmax; left: -14vmax; top: -12vmax; background: radial-gradient(circle at 50% 50%, #E6DDF8 0%, rgba(230,221,248,0) 68%); animation: gBlob1 26s ease-in-out infinite alternate; }
+.gemas__blob--2 { width: 38vmax; height: 38vmax; right: -12vmax; top: 18vh; background: radial-gradient(circle at 50% 50%, #F9DCEA 0%, rgba(249,220,234,0) 68%); animation: gBlob2 32s ease-in-out infinite alternate; }
+.gemas__blob--3 { width: 40vmax; height: 40vmax; left: 12vw; bottom: -18vmax; background: radial-gradient(circle at 50% 50%, #FCEFC4 0%, rgba(252,239,196,0) 68%); animation: gBlob3 29s ease-in-out infinite alternate; }
+.gemas__blob--4 { width: 28vmax; height: 28vmax; right: 8vw; bottom: -6vmax; background: radial-gradient(circle at 50% 50%, #DCEFE1 0%, rgba(220,239,225,0) 68%); animation: gBlob1 35s ease-in-out infinite alternate-reverse; }
+@keyframes gBlob1 { from { transform: translate(0,0) scale(1); } to { transform: translate(7vw,6vh) scale(1.15); } }
+@keyframes gBlob2 { from { transform: translate(0,0) scale(1.1); } to { transform: translate(-8vw,-7vh) scale(.92); } }
+@keyframes gBlob3 { from { transform: translate(0,0) scale(.95); } to { transform: translate(6vw,-8vh) scale(1.12); } }
+
+/* hiasan kecil yang melayang naik: bintang, hati, awan, tunas */
+.gemas__item { position: absolute; bottom: -60px; left: 0; will-change: transform; animation: gRise linear infinite; }
+.gemas__item i { display: block; width: 100%; height: 100%; animation: gSway ease-in-out infinite alternate; }
+.gemas__item svg { display: block; width: 100%; height: 100%; overflow: visible; }
+@keyframes gRise { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(0, calc(-100vh - 140px), 0); } }
+@keyframes gSway { 0% { transform: translateX(-14px) rotate(-12deg) scale(.92); opacity: .55; } 50% { opacity: 1; } 100% { transform: translateX(14px) rotate(12deg) scale(1.08); opacity: .7; } }
+
+/* ---------- 3. Ledakan kecil saat diketuk / diklik ---------- */
+.gemas-pop { position: fixed; z-index: 90; left: 0; top: 0; width: 18px; height: 18px; margin: -9px 0 0 -9px; pointer-events: none; animation: gPop 750ms cubic-bezier(.2,.7,.3,1) forwards; }
+.gemas-pop svg { width: 100%; height: 100%; display: block; }
+@keyframes gPop { 0% { transform: translate(0,0) scale(.3) rotate(0); opacity: 1; } 70% { opacity: 1; } 100% { transform: translate(var(--dx), var(--dy)) scale(1) rotate(var(--rot)); opacity: 0; } }
+
+/* ---------- 4. Gerak kecil yang bikin gemas ---------- */
+.logo__mark { transform-origin: 50% 90%; animation: gWiggle 5s ease-in-out infinite; }
+@keyframes gWiggle { 0%, 82%, 100% { transform: rotate(0); } 86% { transform: rotate(-9deg); } 90% { transform: rotate(8deg); } 94% { transform: rotate(-4deg); } }
+.btn { transition: transform .25s cubic-bezier(.3,1.6,.5,1), background .2s, border-color .2s, box-shadow .2s; }
+.btn:active { transform: scale(.95); }
+.pcard:active { transform: scale(.96); }
+.pcard[aria-pressed="true"] .pcard__mark { animation: gBeat .5s cubic-bezier(.3,1.6,.5,1); }
+@keyframes gBeat { 0% { transform: scale(.4); } 60% { transform: scale(1.5); } 100% { transform: scale(1); } }
+.act.is-done .status { animation: gStatus .55s cubic-bezier(.3,1.6,.5,1); }
+@keyframes gStatus { 0% { transform: scale(.6); } 100% { transform: scale(1); } }
+.progress__fill { background-image: linear-gradient(90deg, var(--purple-600), var(--purple-500), var(--lilac-400), var(--purple-500), var(--purple-600)); background-size: 200% 100%; animation: gShimmer 4s linear infinite; }
+@keyframes gShimmer { to { background-position: -200% 0; } }
+.module__num, .journey__step.is-current i { transition: transform .3s cubic-bezier(.3,1.6,.5,1); }
+.module:hover .module__num { transform: scale(1.12) rotate(-6deg); }
+
+/* kartu tembus tipis agar latar terlihat samar, tetap terbaca */
+.block, .journey, .progress, .acc, .complete { background-color: rgba(254, 251, 245, .94); }
+.section--tint { background: rgba(246, 242, 253, .72); }
+.footer { background: rgba(244, 235, 217, .86); }
+
+/* ---------- 5. Hormati pengguna yang mematikan animasi ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .gemas__blob, .gemas__item, .gemas__item i, .logo__mark, .progress__fill, .gemas-pop { animation: none !important; }
+  .gemas__item { bottom: auto; }
+  .gemas-pop { display: none; }
+}
+

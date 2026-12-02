@@ -19,8 +19,12 @@ Waktu: ± 5 menit. Gratis. Hanya perlu akun Google (misalnya hopespacee@gmail.co
 
 ## Hasil di spreadsheet
 - Sheet **Hasil**: satu baris per pengisian (jawaban Pretest/Posttest 1–12, skor Goals/Pathways/Agency/Total, selisih, refleksi).
-- Sheet **Isian_Modul**: isian worksheet modul, satu isian per baris.
+- Sheet **Isian_Modul_Lebar** (baru): **satu baris per peserta**. Kolom dibuat **otomatis** sesuai pertanyaan: baris 1 berisi kode kolom (mis. `2_sm2` = Modul 2, isian `sm2`), baris 2 berisi teks pertanyaannya. Kalau suatu hari ada pertanyaan baru, kolomnya ditambahkan sendiri di sebelah kanan tanpa menggeser kolom lama. Kirim ulang memperbarui baris yang sama.
+- Sheet **Isian_Modul**: isian worksheet modul dalam format panjang (satu isian per baris), cocok untuk pivot.
 - Pengiriman ulang (mis. refleksi diubah) memperbarui baris yang sama, tidak menggandakan.
+
+## Memperbarui skrip yang sudah terpasang
+Kalau sheet sudah pernah disambungkan: tempel ulang isi `Code.gs` yang baru, lalu **Deploy → Kelola deployment → ikon pensil → Versi: Versi baru → Deploy**. URL tidak berubah. Pastikan `js/labels.js` ikut terunggah bersama website. Sheet **Isian_Modul_Lebar** akan dibuat otomatis pada pengiriman berikutnya. Sheet atau kolom lama (mis. `2_s1`, `2_p5`) tidak dihapus: kolom itu hanya berhenti terisi.
 
 ## Catatan
 - Setiap kali kamu mengubah `Code.gs`, buat **Deployment baru / versi baru** agar perubahan berlaku.

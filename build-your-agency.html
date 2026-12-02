@@ -4,13 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Modul 3: Build Your Agency | HOPE SPACE</title>
-  <meta name="description" content="Modul 3 HOPE SPACE: kenali kekuatan diri dan bangun motivasi untuk terus berusaha.">
+  <meta name="description" content="Modul 3 HOPE SPACE: Build Your Agency. Kenali kekuatanmu, bangun motivasimu!">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/modul.css">
   <link rel="stylesheet" href="css/user.css">
+  <link rel="stylesheet" href="css/gemas.css">
 </head>
 <body>
   <header class="navbar" id="top">
@@ -45,44 +46,142 @@
         <span class="eyebrow">Modul 3 · Minggu kedua · 30 menit</span>
         <h1>Build <em>Your Agency</em></h1>
         <p class="greet" data-greet="Semangat, {nama}! Saatnya mengenali kekuatanmu."></p>
-        <p class="lead">Kenali kekuatanmu dan susun kata-kata semangat yang realistis untuk dirimu sendiri.</p>
-        <div class="chips"><span class="chip">⏱ 30 menit</span><span class="chip">3 aktivitas</span><span class="chip">Agency Thinking</span></div>
+        <p class="lead">Kenali kekuatanmu, bangun motivasimu!</p>
+        <div class="chips"><span class="chip">⏱ 30 menit</span><span class="chip">6 aktivitas</span><span class="chip">Agency Thinking</span></div>
       </div>
     </section>
-    <div class="mod">
+    <div class="mod" data-accordion>
       <nav class="journey" aria-label="Perjalanan HOPE SPACE"><a class="journey__step" data-step="pre" href="hasil-pretest.html"><i>1</i>Pretest</a><a class="journey__step" data-step="m1" href="discover-your-hope.html"><i>2</i>Modul 1</a><a class="journey__step" data-step="m2" href="set-goals-find-pathways.html"><i>3</i>Modul 2</a><a class="journey__step is-current" data-step="m3" href="build-your-agency.html" aria-current="step"><i>4</i>Modul 3</a><a class="journey__step" data-step="m4" href="my-hope-journey.html"><i>5</i>Modul 4</a></nav>
       <div class="progress" aria-live="polite"><span class="progress__text" id="progText">Progres</span><div class="progress__bar" id="progBar" role="progressbar" aria-label="Progres modul" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="progress__fill" id="progFill"></span></div><span class="progress__text" id="progPct">0%</span></div>
 
-      <section class="instruction reveal" aria-labelledby="tujuan">
-        <h2 id="tujuan">Tujuan Modul</h2>
-        <ul><li>Mengenali kekuatan dan potensi dirimu.</li><li>Mengingat pengalaman saat kamu berhasil.</li><li>Menyusun kata-kata penyemangat yang realistis.</li></ul>
-        <p class="instruction__note">Setelah modul ini, kamu bisa menyebutkan kekuatan diri dan punya pernyataan positif untuk menjaga semangat.</p>
+      <!-- WELCOME -->
+      <section class="block intro reveal" id="welcome" aria-labelledby="welcomeT">
+        <h2 id="welcomeT">Build Your Agency 🌷</h2>
+        <p class="strong-line">Kenali kekuatanmu, bangun motivasimu!</p>
+        <p>Setiap orang pernah mengalami kesulitan dalam mencapai sesuatu. Ada kalanya kita merasa ragu, kehilangan semangat, atau berpikir bahwa kita tidak mampu. Namun, pengalaman keberhasilan yang pernah kita lalui dapat mengingatkan bahwa kita memiliki kemampuan untuk berusaha dan berkembang.</p>
+        <p>Melalui modul <em>Build Your Agency</em>, kamu akan diajak mengenali kekuatan diri, mengingat pengalaman keberhasilan, serta membangun motivasi untuk melangkah menuju tujuanmu.</p>
+        <div class="remember"><strong>Remember!</strong><p>Kamu tidak harus selalu berhasil dalam setiap percobaan. Kesulitan bukan berarti kamu tidak mampu. Kamu dapat belajar, mencoba strategi lain, dan melangkah kembali sesuai kemampuanmu.</p></div>
+        <p class="strong-line">Siap mengenali kekuatanmu?</p>
+        <div class="res"><a href="#c1t" class="btn">Mulai Perjalananmu</a></div>
       </section>
 
-      <details class="acc acc--flow reveal"><summary>Ikut sesi bersama fasilitator? Lihat panduan waktunya</summary>
-        <ol class="flow"><li><b>5 menit</b><span><strong>Pembukaan.</strong> Mengulas tujuan dan strategi dari sesi sebelumnya.</span></li><li><b>5 menit</b><span><strong>Psikoedukasi.</strong> Agency Thinking dan motivasi.</span></li><li><b>5 menit</b><span><strong>Refleksi diri.</strong> Mengisi My Strengths Worksheet.</span></li><li><b>10 menit</b><span><strong>Latihan.</strong> Menyusun positive self-talk.</span></li><li><b>5 menit</b><span><strong>Penutup.</strong> Menerapkannya dalam keseharian.</span></li></ol></details>
+      <details class="acc reveal" id="tujuan"><summary>Apa yang akan kamu pelajari?</summary><div class="acc__body">
+        <ul><li>Mengenali kekuatan dan kemampuan yang kamu miliki.</li><li>Mengingat pengalaman ketika kamu berhasil menghadapi tantangan.</li><li>Memahami bagaimana usaha dan pengalaman dapat menjadi sumber motivasi.</li><li>Belajar berbicara kepada diri sendiri dengan kalimat yang positif dan realistis.</li><li>Menentukan langkah kecil yang dapat dilakukan untuk mencapai tujuan.</li></ul>
+      </div></details>
 
+      <!-- AKTIVITAS 1: PPT -->
       <article class="block act reveal" data-act="c1" aria-labelledby="c1t">
-        <div class="block__top"><span class="tag">Aktivitas 1 · Belajar</span><span class="status">Belum selesai</span></div>
-        <h2 id="c1t">Kenali Kekuatan dan Potensimu</h2>
-        <p>Semangat untuk terus berusaha tumbuh dari mengenal dirimu sendiri. Klik tiga bagian ini:</p><div class="tabs" data-gate="agency"><div class="tablist" role="tablist"><button class="tab" role="tab" id="agency-t0" aria-controls="agency-p0" aria-selected="true" tabindex="0">Agency</button><button class="tab" role="tab" id="agency-t1" aria-controls="agency-p1" aria-selected="false" tabindex="-1">Kekuatan diri</button><button class="tab" role="tab" id="agency-t2" aria-controls="agency-p2" aria-selected="false" tabindex="-1">Pengalaman berhasil</button></div><div class="tabpanel" role="tabpanel" id="agency-p0" aria-labelledby="agency-t0"><p>Agency adalah semangat dan keyakinan untuk mulai bergerak dan terus berusaha, walau jalannya tidak selalu mulus.</p></div><div class="tabpanel" role="tabpanel" id="agency-p1" aria-labelledby="agency-t1" hidden><p>Kemampuan, sifat baik, dan hal-hal yang kamu punya. Semua itu modal untuk mencapai tujuanmu.</p><p class="example"><b>Contoh:</b> Teliti, suka membantu teman, tidak mudah menyerah.</p></div><div class="tabpanel" role="tabpanel" id="agency-p2" aria-labelledby="agency-t2" hidden><p>Saat kamu pernah menyelesaikan sesuatu yang sulit, itu bukti kamu mampu berusaha. Ingat lagi untuk menambah keyakinanmu.</p><p class="example"><b>Contoh:</b> Berhasil presentasi di depan kelas setelah latihan berkali-kali.</p></div></div><label class="check"><input type="checkbox" data-check="c1" data-requires-tabs="agency"><span>Saya sudah membaca materi ini</span></label><p class="gate-hint"></p>
+        <div class="block__top"><span class="tag">Aktivitas 1 · Materi PPT</span><span class="status">Belum selesai</span></div>
+        <h2 id="c1t">Let’s Learn About Agency! 💡</h2>
+        <p>Sebelum mulai mengenali kekuatan diri, yuk pahami terlebih dahulu apa itu <em>agency thinking</em> dan bagaimana hal tersebut dapat membantu kita tetap termotivasi dalam mencapai tujuan.</p>
+        <p>Di bagian ini, kamu akan belajar tentang motivasi, kekuatan diri, pengalaman keberhasilan, dan bagaimana berbicara kepada diri sendiri dengan cara yang lebih positif dan realistis.</p>
+        <p class="strong-line">Yuk, pelajari materi berikut dan temukan hal-hal yang bisa menjadi bekalmu untuk terus berkembang!</p>
+        <div class="res"><a class="btn" href="assets/ppt-3-build-your-agency.pdf" target="_blank" rel="noopener">Mulai Belajar</a><span class="res__note">Buka materi PPT (PDF) di tab baru</span></div>
+        <p class="step-hint">Ringkasan materi PPT. Klik satu per satu:</p>
+        <div class="tabs" data-gate="agency"><div class="tablist" role="tablist" aria-label="Ringkasan materi PPT"><button class="tab" role="tab" id="agency-t0" aria-controls="agency-p0" aria-selected="true" tabindex="0">Agency Thinking</button><button class="tab" role="tab" id="agency-t1" aria-controls="agency-p1" aria-selected="false" tabindex="-1">Motivasi &amp; Tujuan</button><button class="tab" role="tab" id="agency-t2" aria-controls="agency-p2" aria-selected="false" tabindex="-1">Kekuatan Diri</button><button class="tab" role="tab" id="agency-t3" aria-controls="agency-p3" aria-selected="false" tabindex="-1">Pengalaman Berhasil</button><button class="tab" role="tab" id="agency-t4" aria-controls="agency-p4" aria-selected="false" tabindex="-1">Positive Self-Talk</button><button class="tab" role="tab" id="agency-t5" aria-controls="agency-p5" aria-selected="false" tabindex="-1">Contoh</button><button class="tab" role="tab" id="agency-t6" aria-controls="agency-p6" aria-selected="false" tabindex="-1">Latihan</button></div>
+          <div class="tabpanel" role="tabpanel" id="agency-p0" aria-labelledby="agency-t0"><h3>Apa itu Agency Thinking?</h3><p><em>Agency thinking</em> adalah dorongan untuk memulai dan mempertahankan usaha dalam mencapai tujuan.</p><ol class="pts"><li><b>01</b><div><strong>Mulai</strong><p>Berani mengambil langkah.</p></div></li><li><b>02</b><div><strong>Bertahan</strong><p>Terus berusaha saat sulit.</p></div></li><li><b>03</b><div><strong>Coba lagi</strong><p>Cari cara yang berbeda.</p></div></li></ol><p class="example">“Aku belum sampai, tapi aku bisa terus berusaha.” Tidak harus selalu semangat.</p></div>
+          <div class="tabpanel" role="tabpanel" id="agency-p1" aria-labelledby="agency-t1" hidden><h3>Motivasi dan Pencapaian Tujuan</h3><p>Motivasi membantu kita bergerak, sedangkan usaha dan strategi menjaga kita tetap melangkah.</p><ol class="pts"><li><b>01</b><div><strong>Tujuan</strong><p>Apa yang ingin aku capai?</p></div></li><li><b>02</b><div><strong>Motivasi</strong><p>Apa alasanku untuk mencoba?</p></div></li><li><b>03</b><div><strong>Usaha</strong><p>Langkah apa yang bisa kulakukan?</p></div></li><li><b>04</b><div><strong>Strategi</strong><p>Apa yang bisa aku ubah jika sulit?</p></div></li></ol><p class="example">Kalau satu cara belum berhasil, bukan berarti tujuanmu harus berhenti. Kamu bisa menyesuaikan strategi.</p></div>
+          <div class="tabpanel" role="tabpanel" id="agency-p2" aria-labelledby="agency-t2" hidden><h3>Mengenali Kekuatan Diri</h3><p>Kekuatan bukan cuma hal yang paling kamu kuasai. Kekuatan diri adalah kemampuan, sikap, atau sumber daya yang bisa membantumu menghadapi tantangan.</p><p class="example"><b>Contohnya:</b> teliti, kreatif, sabar, berani bertanya.<br><b>Bisa juga:</b> mau belajar, konsisten, mampu bekerja sama.</p><p>Kekuatan tidak harus sempurna dan dapat berkembang seiring latihan.</p><p><strong>Coba perhatikan:</strong> hal apa yang sering orang apresiasi darimu? Kamu punya hal yang bisa diandalkan.</p></div>
+          <div class="tabpanel" role="tabpanel" id="agency-p3" aria-labelledby="agency-t3" hidden><h3>Pengalaman Keberhasilan sebagai Sumber Motivasi</h3><p>Keberhasilan tidak selalu harus besar. Hal kecil pun bisa jadi bukti bahwa kamu mampu.</p><ol class="pts"><li><b>01</b><div><strong>Menghadapi</strong><p>Tantangan yang pernah terasa sulit.</p></div></li><li><b>02</b><div><strong>Berusaha</strong><p>Apa yang kamu lakukan saat itu?</p></div></li><li><b>03</b><div><strong>Berhasil</strong><p>Apa yang akhirnya bisa kamu capai?</p></div></li><li><b>04</b><div><strong>Belajar</strong><p>Kekuatan apa yang kamu gunakan?</p></div></li></ol><p class="example">“Aku pernah melewati hal sulit. Pengalaman itu bisa jadi bekal untuk mencoba lagi.”</p></div>
+          <div class="tabpanel" role="tabpanel" id="agency-p4" aria-labelledby="agency-t4" hidden><h3>Apa itu Positive Self-Talk?</h3><p>Positive self-talk adalah cara kita berbicara kepada diri sendiri, terutama saat menghadapi situasi sulit.</p><div class="duo"><div><strong>Suara yang menjatuhkan</strong><p>“Aku selalu gagal. Aku memang nggak bisa.”</p></div><div><strong>Suara yang mendukung</strong><p>“Ini memang sulit, tapi aku bisa belajar.”</p></div></div><p class="example">Self-talk positif bukan menyangkal masalah, tapi memberi diri dukungan yang realistis.</p></div>
+          <div class="tabpanel" role="tabpanel" id="agency-p5" aria-labelledby="agency-t5" hidden><h3>Contoh Positive Self-Talk</h3><p>Pilih kata-kata yang terasa masuk akal dan bisa kamu percaya.</p><ol class="pts"><li><b>01</b><div><strong>Saat bingung memulai</strong><p>“Saya bisa memulai dari langkah kecil terlebih dahulu.”</p></div></li><li><b>02</b><div><strong>Saat menghadapi tugas sulit</strong><p>“Saya pernah berhasil menyelesaikan tugas yang sulit, jadi saya bisa mencoba kembali.”</p></div></li><li><b>03</b><div><strong>Saat cara pertama tidak berhasil</strong><p>“Jika cara pertama belum berhasil, saya masih bisa mencoba cara lain.”</p></div></li></ol><p class="example">Kalimatnya boleh sederhana, yang penting suportif, realistis, dan sesuai dirimu.</p></div>
+          <div class="tabpanel" role="tabpanel" id="agency-p6" aria-labelledby="agency-t6" hidden><h3>Latihan Menyusun Positive Self-Talk</h3><p>Coba ubah kalimat yang melemahkan menjadi kalimat yang mendukung dirimu.</p><ol class="pts"><li><b>01</b><div><strong>Pikirkan situasi</strong><p>Kapan kamu biasanya merasa ragu, takut gagal, atau kehilangan motivasi?</p></div></li><li><b>02</b><div><strong>Kenali pikiranmu</strong><p>Apa yang biasanya kamu katakan kepada diri sendiri saat itu?</p></div></li><li><b>03</b><div><strong>Susun ulang</strong><p>Buat kalimat yang lebih realistis, hangat, dan mendorongmu mencoba.</p></div></li></ol><p class="example"><b>Contoh:</b> “Aku nggak akan bisa” → “Aku belum menguasainya, tapi aku bisa belajar sedikit demi sedikit.”</p><p>Sekarang, coba buat satu kalimat yang ingin kamu ingat saat menghadapi tantangan. Kamu akan menuliskannya di Aktivitas 6.</p></div>
+        </div>
+        <label class="check"><input type="checkbox" data-check="c1" data-requires-tabs="agency"><span>Saya sudah mempelajari materi ini</span></label><p class="gate-hint"></p>
       </article>
 
-      <article class="block act reveal" data-act="c2" data-fields="g1,g2,g3,g4,g5" aria-labelledby="c2t">
-        <div class="block__top"><span class="tag">Aktivitas 2 · Worksheet</span><span class="status">Belum selesai</span></div>
-        <h2 id="c2t">My Strengths Worksheet</h2>
-        <div class="recall"><strong>Tujuanmu dari Modul 2:</strong> <em data-recall="2:s1" data-empty="Belum ada. Kamu bisa mengisinya di SMART Goals Worksheet pada Modul 2.">–</em></div><p>Jawab satu per satu, santai saja.</p><div class="ws"><div class="ws__title">My Strengths Worksheet</div><div class="field"><label for="g1">Pengalaman berhasil apa yang pernah kualami?</label><small>Tidak harus besar.</small><textarea id="g1" data-field="g1" rows="4" placeholder="Misalnya: berhasil menyelesaikan tugas sulit…"></textarea></div><div class="field"><label for="g2">Kekuatan apa yang kupakai saat itu?</label><textarea id="g2" data-field="g2" rows="4" placeholder="Misalnya: tekun, mau bertanya, kreatif…"></textarea></div><div class="field"><label for="g3">Apa yang membantuku berhasil?</label><textarea id="g3" data-field="g3" rows="4" placeholder="Hal atau kebiasaan yang membantumu…"></textarea></div><div class="field"><label for="g4">Dukungan apa yang pernah kuterima?</label><textarea id="g4" data-field="g4" rows="4" placeholder="Dari siapa dan bentuknya apa…"></textarea></div><div class="field"><label for="g5">Bagaimana kekuatan itu bisa membantuku mencapai tujuan berikutnya?</label><textarea id="g5" data-field="g5" rows="4" placeholder="Hubungkan dengan tujuanmu…"></textarea></div><div class="ws__bar"><button type="button" class="btn btn--small" data-save>Simpan</button><button type="button" class="btn btn--small btn--ghost" data-reset="c2">Kosongkan</button><span class="ws__status" role="status">Tersimpan otomatis di browser ini.</span></div></div>
+      <!-- AKTIVITAS 2: VIDEO -->
+      <article class="block act reveal" data-act="c2" aria-labelledby="c2t">
+        <div class="block__top"><span class="tag">Aktivitas 2 · Video Edukasi</span><span class="status">Belum selesai</span></div>
+        <h2 id="c2t">Let’s Watch! 🎬</h2>
+        <p>Terkadang, mencapai tujuan tidak selalu berjalan sesuai harapan. Ada saatnya kamu merasa semangat, tetapi ada juga saat kamu merasa lelah atau ingin menyerah.</p>
+        <p class="strong-line">Melalui video ini, yuk pahami bagaimana mengenali kekuatan diri, mengingat pengalaman keberhasilan, dan tetap memberi kesempatan kepada diri sendiri untuk mencoba kembali.</p>
+        <div class="video video--file"><video id="agencyVideo" controls preload="metadata" playsinline poster="assets/video-building-your-motivation-poster.jpg" aria-label="Video Building Your Motivation"><source src="assets/video-building-your-motivation.mp4" type="video/mp4">Browser kamu belum mendukung pemutar video. Unduh videonya di <a href="assets/video-building-your-motivation.mp4">tautan ini</a>.</video></div>
+        <p class="video__alt">Video tidak bisa diputar? <a href="assets/video-building-your-motivation.mp4" target="_blank" rel="noopener">Buka video di tab baru</a>.</p>
+        <p class="src">Judul: <em>Building Your Motivation</em> · HOPE SPACE</p>
+        <label class="check"><input type="checkbox" data-check="c2"><span>Saya sudah menonton video ini</span></label>
       </article>
 
-      <article class="block act reveal" data-act="c3" data-fields="c3" data-cards="1" aria-labelledby="c3t">
-        <div class="block__top"><span class="tag">Aktivitas 3 · Positive Self-Talk</span><span class="status">Belum selesai</span></div>
-        <h2 id="c3t">Positive Self-Talk Cards</h2>
-        <p>Self-talk positif adalah cara bicara pada diri sendiri yang menyemangati dan tetap realistis. <strong>Ketuk kartu</strong> yang paling cocok denganmu, lalu tulis versimu sendiri.</p>
-        <div class="pcards"><button type="button" class="pcard" data-card="0" aria-pressed="false"><span class="pcard__mark" aria-hidden="true">♡</span>Saya dapat memulai dari langkah kecil.</button><button type="button" class="pcard" data-card="1" aria-pressed="false"><span class="pcard__mark" aria-hidden="true">♡</span>Saya memiliki kemampuan yang dapat dikembangkan.</button><button type="button" class="pcard" data-card="2" aria-pressed="false"><span class="pcard__mark" aria-hidden="true">♡</span>Kesulitan bukan berarti saya tidak bisa mencapai tujuan.</button><button type="button" class="pcard" data-card="3" aria-pressed="false"><span class="pcard__mark" aria-hidden="true">♡</span>Saya dapat mencoba strategi lain ketika cara pertama belum berhasil.</button><button type="button" class="pcard" data-card="4" aria-pressed="false"><span class="pcard__mark" aria-hidden="true">♡</span>Saya akan berusaha sesuai kemampuan dan rencana yang telah saya buat.</button></div>
+      <!-- AKTIVITAS 3: INFOGRAFIS -->
+      <article class="block act reveal" data-act="c3" aria-labelledby="c3t">
+        <div class="block__top"><span class="tag">Aktivitas 3 · Infografis</span><span class="status">Belum selesai</span></div>
+        <h2 id="c3t">Remember This! ✨</h2>
+        <p>Setelah mempelajari materi dan menonton video, yuk lihat kembali poin-poin penting tentang <em>agency thinking</em> melalui infografis berikut.</p>
+        <p>Kamu bisa menggunakannya untuk mengingat kembali hal-hal yang telah dipelajari dan memahami bagaimana kekuatan diri serta motivasi dapat membantumu menghadapi tantangan.</p>
+        <div class="res"><a class="btn" href="assets/infografis-agency-thinking.pdf" target="_blank" rel="noopener">Lihat Infografis</a><span class="res__note">Buka infografis (PDF) di tab baru</span></div>
+        <figure class="infog"><a href="assets/infografis-agency-thinking.pdf" target="_blank" rel="noopener" aria-label="Buka infografis Agency Thinking dalam bentuk PDF"><img src="assets/infografis-agency-thinking.jpg" width="1024" height="1536" loading="lazy" alt="Infografis Agency Thinking: keyakinan bahwa kita bisa memulai, berusaha, dan mencapai tujuan kita sendiri. Berisi pengertian agency thinking, alasan motivasi penting, peran ketekunan, dan dampak positifnya: lebih percaya diri, lebih siap menghadapi tantangan, serta lebih dekat dengan tujuan dan versi terbaik diri. Pesan penutup: Small Steps, Big Achievements!"></a><figcaption>Infografis Agency Thinking · HOPE SPACE</figcaption></figure>
+        <p class="step-hint">Poin penting dari infografis:</p>
+        <ol class="pts"><li><b>01</b><div><strong>Apa itu Agency Thinking?</strong><p>Cara berpikir yang membuat kita percaya bahwa kita punya kendali untuk menentukan langkah, mengatasi tantangan, dan mencapai tujuan.</p></div></li><li><b>02</b><div><strong>Mengapa Motivasi itu Penting?</strong><p>Motivasi adalah bahan bakar untuk terus bergerak. Tanpa motivasi, kita mudah menyerah, sulit fokus, dan kehilangan arah.</p></div></li><li><b>03</b><div><strong>Peran Ketekunan</strong><p>Ketekunan membantu kita tetap berusaha meski menghadapi kesulitan, sehingga kita bisa belajar, berkembang, dan mendekati tujuan sedikit demi sedikit.</p></div></li><li><b>04</b><div><strong>Dampak Positifnya</strong><p>Lebih percaya diri, lebih siap menghadapi tantangan, dan lebih dekat dengan tujuan serta versi terbaik diri.</p></div></li></ol>
+        <p class="strong-line">Dengan agency thinking, motivasi dan ketekunan, kita bisa melangkah lebih jauh menuju tujuan kita! Small steps, big achievements!</p>
+        <label class="check"><input type="checkbox" data-check="c3"><span>Saya sudah melihat infografis ini</span></label>
+      </article>
+
+      <!-- AKTIVITAS 4: MY STRENGTHS WORKSHEET -->
+      <article class="block act reveal" data-act="c4" data-fields="g1,g2,g3,g4,g5" aria-labelledby="c4t">
+        <div class="block__top"><span class="tag">Aktivitas 4 · Worksheet</span><span class="status">Belum selesai</span></div>
+        <h2 id="c4t">Discover Your Strengths! 🌷</h2>
+        <p>Setiap orang memiliki kekuatan dan pengalaman keberhasilan, termasuk kamu. Terkadang, kita terlalu fokus pada hal yang belum berhasil sampai lupa dengan kemampuan yang sudah kita miliki.</p>
+        <p>Melalui worksheet ini, yuk luangkan waktu untuk mengingat pengalaman yang pernah berhasil kamu lalui, mengenali kekuatan yang kamu gunakan, dan menemukan hal-hal yang membantumu mencapai keberhasilan tersebut.</p>
+        <div class="instr"><h3>Instruksi</h3><ul class="dots"><li>Isi setiap bagian berdasarkan pengalamanmu sendiri.</li><li>Tidak harus pengalaman besar, keberhasilan sederhana pun tetap berarti.</li></ul></div>
+        <div class="recall"><strong>Tujuanmu dari Modul 2:</strong> <em data-recall="2:sm7" data-empty="Belum ada. Kamu bisa mengisinya di SMART Goals Worksheet pada Modul 2.">–</em></div>
+        <div class="res"><a class="btn" href="#ws3" data-start-ws>Mulai My Strengths Worksheet</a><a class="btn btn--ghost" href="assets/my-strengths-worksheet.pdf" target="_blank" rel="noopener">Buka versi PDF</a></div>
+        <div class="ws ws--grid" id="ws3"><div class="ws__title">My Strengths Worksheet</div><h3 class="ws__head">Yuk, kenali kekuatanmu melalui <em>pengalaman yang pernah kamu lalui!</em></h3><p class="ws__sub">Isi dengan mengingat pengalaman nyata dalam hidupmu ♡</p>
+          <div class="ws__grid">
+            <div class="field"><div class="field__head"><span class="field__num" aria-hidden="true">1</span><label for="g1">Pengalaman keberhasilan yang pernah kamu alami</label></div><small id="g1-hint">Contoh: menyelesaikan tugas, berani mencoba hal baru, atau mengatasi masalah.</small><textarea id="g1" data-field="g1" rows="5" aria-describedby="g1-hint" placeholder="Tulis jawabanmu di sini…"></textarea></div>
+            <div class="field"><div class="field__head"><span class="field__num" aria-hidden="true">2</span><label for="g2">Kemampuan atau kekuatan yang kamu gunakan</label></div><small id="g2-hint">Contoh: tekun, kreatif, berani, disiplin, atau mampu bekerja sama.</small><textarea id="g2" data-field="g2" rows="5" aria-describedby="g2-hint" placeholder="Tulis jawabanmu di sini…"></textarea></div>
+            <div class="field"><div class="field__head"><span class="field__num" aria-hidden="true">3</span><label for="g3">Hal yang membantu keberhasilan tersebut</label></div><small id="g3-hint">Apa yang kamu lakukan, strategi apa yang kamu coba, atau apa yang membuatmu terus berusaha?</small><textarea id="g3" data-field="g3" rows="5" aria-describedby="g3-hint" placeholder="Tulis jawabanmu di sini…"></textarea></div>
+            <div class="field"><div class="field__head"><span class="field__num" aria-hidden="true">4</span><label for="g4">Dukungan yang pernah kamu terima</label></div><small id="g4-hint">Misalnya: dukungan teman, keluarga, guru, lingkungan, atau bantuan yang kamu minta.</small><textarea id="g4" data-field="g4" rows="5" aria-describedby="g4-hint" placeholder="Tulis jawabanmu di sini…"></textarea></div>
+            <div class="field field--wide"><div class="field__head"><span class="field__num" aria-hidden="true">5</span><label for="g5">Bagaimana kekuatan tersebut dapat kamu gunakan untuk mencapai tujuan berikutnya?</label></div><small id="g5-hint">Pikirkan tujuan yang sedang atau ingin kamu capai. Kekuatan apa yang bisa kamu andalkan?</small><textarea id="g5" data-field="g5" rows="5" aria-describedby="g5-hint" placeholder="Tulis jawabanmu di sini…"></textarea></div>
+          </div>
+          <p class="ws__tag">Setiap keberhasilan punya cerita. Dan cerita itu menunjukkan kekuatanmu.</p>
+          <div class="ws__bar"><button type="button" class="btn btn--small" data-save>Simpan</button><button type="button" class="btn btn--small btn--ghost" data-reset="c4">Kosongkan</button><span class="ws__status" role="status">Tersimpan otomatis di browser ini.</span></div></div>
+      </article>
+
+      <!-- AKTIVITAS 5: MY MOTIVATION JOURNAL -->
+      <article class="block act reveal" data-act="c5" data-fields="j1,j2,j3,j4,j5,j6" aria-labelledby="c5t">
+        <div class="block__top"><span class="tag">Aktivitas 5 · Jurnal</span><span class="status">Belum selesai</span></div>
+        <h2 id="c5t">Let’s Reflect on Your Goals! 📝</h2>
+        <p>Setelah mengenali kekuatan dirimu, sekarang waktunya menghubungkannya dengan tujuan yang ingin kamu capai.</p>
+        <p>Melalui <em>My Motivation Journal</em>, kamu akan diajak memahami alasan di balik tujuanmu, hal-hal yang membuatmu tetap berusaha, serta langkah kecil yang dapat kamu mulai.</p>
+        <div class="instr"><h3>Petunjuk</h3><ul class="dots"><li>Isi jurnal ini dengan tujuan yang benar-benar ingin kamu capai.</li><li>Tidak perlu sempurna. Jawablah dengan jujur sesuai dirimu.</li><li>Tidak ada jawaban benar atau salah. Tuliskan apa yang benar-benar kamu pikirkan dan rasakan.</li></ul></div>
+        <div class="res"><a class="btn" href="#ws4" data-start-ws>Mulai My Motivation Journal</a><a class="btn btn--ghost" href="assets/my-motivation-journal.pdf" target="_blank" rel="noopener">Buka versi PDF</a></div>
+        <div class="ws ws--grid" id="ws4"><div class="ws__title">My Motivation Journal</div><h3 class="ws__head">Kenali apa yang penting bagimu, dan <em>temukan alasan untuk terus melangkah.</em></h3><p class="ws__sub">Jawab dengan jujur, tidak perlu sempurna ♡</p>
+          <div class="ws__grid">
+            <div class="field"><div class="field__head"><span class="field__num" aria-hidden="true">1</span><label for="j1">My Goal: tujuan yang ingin aku capai</label></div><small id="j1-hint">Contoh: lebih konsisten belajar, berani presentasi, atau mengembangkan hobi.</small><textarea id="j1" data-field="j1" rows="5" aria-describedby="j1-hint" placeholder="Tulis jawabanmu di sini…"></textarea><button type="button" class="btn btn--small btn--ghost copybtn" data-copy-from="2:sm7" data-copy-to="j1">Ambil dari Modul 2</button></div>
+            <div class="field"><div class="field__head"><span class="field__num" aria-hidden="true">2</span><label for="j2">Why It Matters: mengapa tujuan ini penting bagiku?</label></div><small id="j2-hint">Apa arti tujuan ini bagimu? Apa yang ingin kamu rasakan atau capai?</small><textarea id="j2" data-field="j2" rows="5" aria-describedby="j2-hint" placeholder="Tulis jawabanmu di sini…"></textarea></div>
+            <div class="field"><div class="field__head"><span class="field__num" aria-hidden="true">3</span><label for="j3">My Strengths: kekuatan yang bisa aku andalkan</label></div><small id="j3-hint">Ingat kekuatan dari worksheet sebelumnya. Mana yang bisa membantumu?</small><textarea id="j3" data-field="j3" rows="5" aria-describedby="j3-hint" placeholder="Tulis jawabanmu di sini…"></textarea><button type="button" class="btn btn--small btn--ghost copybtn" data-copy-from="g2" data-copy-to="j3">Ambil dari My Strengths Worksheet</button></div>
+            <div class="field"><div class="field__head"><span class="field__num" aria-hidden="true">4</span><label for="j4">My Motivation: hal yang membuatku ingin terus berusaha</label></div><small id="j4-hint">Apa yang mengingatkanmu bahwa tujuan ini layak diperjuangkan?</small><textarea id="j4" data-field="j4" rows="5" aria-describedby="j4-hint" placeholder="Tulis jawabanmu di sini…"></textarea></div>
+            <div class="field"><div class="field__head"><span class="field__num" aria-hidden="true">5</span><label for="j5">When Things Get Difficult: apa yang bisa kulakukan saat menghadapi kesulitan?</label></div><small id="j5-hint">Misalnya: istirahat sejenak, meminta bantuan, atau mencoba strategi berbeda.</small><textarea id="j5" data-field="j5" rows="5" aria-describedby="j5-hint" placeholder="Tulis jawabanmu di sini…"></textarea></div>
+            <div class="field"><div class="field__head"><span class="field__num" aria-hidden="true">6</span><label for="j6">My Next Small Step: langkah kecil yang akan aku lakukan selanjutnya</label></div><small id="j6-hint">Apa satu tindakan sederhana dan realistis yang bisa kamu mulai?</small><textarea id="j6" data-field="j6" rows="5" aria-describedby="j6-hint" placeholder="Tulis jawabanmu di sini…"></textarea></div>
+          </div>
+          <p class="ws__tag">Tujuan yang berarti bisa menjadi alasan untuk terus mencoba.</p>
+          <div class="ws__bar"><button type="button" class="btn btn--small" data-save>Simpan</button><button type="button" class="btn btn--small btn--ghost" data-reset="c5">Kosongkan</button><span class="ws__status" role="status">Tersimpan otomatis di browser ini.</span></div></div>
+      </article>
+
+      <!-- AKTIVITAS 6: POSITIVE SELF-TALK CARDS -->
+      <article class="block act reveal" data-act="c6" data-fields="c3" data-cards="1" aria-labelledby="c6t">
+        <div class="block__top"><span class="tag">Aktivitas 6 · Positive Self-Talk</span><span class="status">Belum selesai</span></div>
+        <h2 id="c6t">Words to Encourage Yourself! 💌</h2>
+        <p>Cara kita berbicara kepada diri sendiri dapat memengaruhi bagaimana kita menghadapi tantangan. Ketika mengalami kesulitan, cobalah mengganti pikiran yang melemahkan dengan pernyataan yang lebih positif, realistis, dan mendukung dirimu.</p>
+        <p>Bacalah kartu-kartu berikut. <strong>Ketuk kartu</strong> yang paling kamu butuhkan saat ini, dan ingatlah untuk menggunakannya ketika kamu mulai merasa ragu atau kehilangan motivasi.</p>
+        <div class="pcards"><button type="button" class="pcard" data-card="0" aria-pressed="false"><span class="pcard__mark" aria-hidden="true">♡</span>Saya dapat memulai dari langkah kecil.</button><button type="button" class="pcard" data-card="1" aria-pressed="false"><span class="pcard__mark" aria-hidden="true">♡</span>Saya memiliki kemampuan yang dapat dikembangkan.</button><button type="button" class="pcard" data-card="2" aria-pressed="false"><span class="pcard__mark" aria-hidden="true">♡</span>Kesulitan bukan berarti saya tidak bisa mencapai tujuan.</button><button type="button" class="pcard" data-card="3" aria-pressed="false"><span class="pcard__mark" aria-hidden="true">♡</span>Saya dapat mencoba strategi lain ketika cara pertama belum berhasil.</button><button type="button" class="pcard" data-card="4" aria-pressed="false"><span class="pcard__mark" aria-hidden="true">♡</span>Saya akan berusaha sesuai kemampuan dan rencana yang telah saya buat.</button><div class="pcard pcard--note" role="note"><strong>Reminder</strong>Kartu ini adalah pengingat motivasional, bukan jaminan bahwa seluruh tujuan pasti tercapai.</div></div>
         <p class="pcount" id="cardCount" aria-live="polite">Kartu terpilih: 0</p>
-        <div class="ws ws--single"><div class="ws__title">Pernyataan Milikku</div><div class="field"><label for="c3">Tulis pernyataan positifmu sendiri</label><small>Pakai kata-katamu, tetap realistis.</small><textarea id="c3" data-field="c3" rows="3" placeholder="Misalnya: aku boleh pelan-pelan, yang penting terus jalan."></textarea></div><div class="ws__bar"><button type="button" class="btn btn--small" data-save>Simpan</button><button type="button" class="btn btn--small btn--ghost" data-reset="c3">Kosongkan</button><span class="ws__status" role="status">Tersimpan otomatis di browser ini.</span></div></div>
-        <p class="gate-hint">Kartu ini pengingat semangat, bukan jaminan semua tujuan pasti tercapai.</p>
+        <div class="res"><a class="btn btn--ghost" href="assets/positive-self-talk-cards.pdf" target="_blank" rel="noopener">Simpan / cetak kartu (PDF)</a><span class="res__note">Simpan atau cetak agar bisa dibaca kapan pun kamu membutuhkannya.</span></div>
+        <div class="ws ws--single"><div class="ws__title">Pernyataan Milikku</div><div class="field"><label for="c3">Tulis satu kalimat yang ingin kamu ingat saat menghadapi tantangan</label><small>Pakai kata-katamu, hangat, dan tetap realistis. Misalnya: “Aku belum menguasainya, tapi aku bisa belajar sedikit demi sedikit.”</small><textarea id="c3" data-field="c3" rows="3" placeholder="Tulis kalimatmu di sini…"></textarea></div><div class="ws__bar"><button type="button" class="btn btn--small" data-save>Simpan</button><button type="button" class="btn btn--small btn--ghost" data-reset="c6">Kosongkan</button><span class="ws__status" role="status">Tersimpan otomatis di browser ini.</span></div></div>
       </article>
+
+      <!-- PENUTUP (tampil setelah semua aktivitas selesai) -->
+      <section class="block closing" id="closing" aria-labelledby="closingT" hidden>
+        <h2 id="closingT">You’ve Made It! 💜</h2>
+        <p class="strong-line"><em>Satu langkah kecil juga merupakan sebuah kemajuan.</em></p>
+        <p>Kamu telah menyelesaikan perjalanan untuk mengenali kekuatan diri, mengingat pengalaman keberhasilan, dan membangun motivasi untuk mencapai tujuan.</p>
+        <p>Sekarang, kamu tahu bahwa motivasi tidak harus selalu muncul setiap saat. Ketika menghadapi kesulitan, kamu tetap bisa mengandalkan kekuatan diri, mencoba strategi lain, dan memulai kembali dari langkah kecil.</p>
+        <p>Ingat, kamu tidak harus menjadi sempurna untuk terus berkembang. Setiap usaha, proses belajar, dan keberanian untuk mencoba memiliki arti.</p>
+        <h3>Dear, You… 💌</h3>
+        <p>Kamu memiliki kekuatan untuk berkembang. Kamu boleh merasa ragu, boleh beristirahat, dan boleh mencoba kembali. Tidak harus semuanya selesai hari ini. Mulailah dari satu langkah kecil, dan beri dirimu kesempatan untuk terus belajar.</p>
+        <p class="strong-line">Keep growing, one step at a time. 🌱</p>
+        <p class="strong-line">Thank you for completing Build Your Agency! 💜</p>
+      </section>
 
       <div class="complete" id="complete"><h2 id="completeTitle">Sudah menyelesaikan semuanya?</h2><p id="completeHint"></p><div class="complete__row"><button type="button" class="btn" id="doneBtn" disabled>Tandai Modul 3 Selesai</button><button type="button" class="btn btn--ghost" id="undoBtn" hidden>Batalkan Tanda Selesai</button><a href="my-hope-journey.html" class="btn" id="nextModuleBtn" hidden>Lanjut ke Modul 4</a></div></div>
 
@@ -118,7 +217,8 @@
 
   <script src="js/main.js"></script>
   <script src="js/user.js"></script>
-  <script>window.MODULE = { id: 3, doneText: "Mantap! Kamu sudah mengenali kekuatanmu dan punya kata-kata penyemangat. Lanjut ke Modul 4 untuk menyusun rencana tindakanmu." };</script>
+  <script>window.MODULE = { id: 3, doneText: "Kamu sudah mengenali kekuatanmu dan punya kata-kata penyemangat. Satu langkah kecil juga merupakan sebuah kemajuan. Lanjut ke Modul 4 untuk merancang langkah nyatamu." };</script>
   <script src="js/modul.js"></script>
+  <script src="js/gemas.js" defer></script>
 </body>
 </html>

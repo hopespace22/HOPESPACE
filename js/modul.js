@@ -74,9 +74,9 @@
   var steppers = [];
   $$('.ws').forEach(function (ws) {
     var fs = $$('.field', ws);
-    if (fs.length < 2) return;
+    if (fs.length < 2 || ws.classList.contains('ws--grid')) return;
     var cur = 0;
-    for (var i = 0; i < fs.length; i++) { if (!($('textarea', fs[i]).value || '').trim()) { cur = i; break; } }
+    for (var i = 0; i < fs.length; i++) { if (!($('textarea, select, input[data-field]', fs[i]).value || '').trim()) { cur = i; break; } }
     var nav = document.createElement('div');
     nav.className = 'steps';
     nav.innerHTML = '<span class="steps__count" aria-live="polite"></span><div class="steps__dots"></div><div class="steps__btns"><button type="button" class="btn btn--small btn--ghost" data-prev>← Sebelumnya</button><button type="button" class="btn btn--small" data-next>Lanjut →</button></div>';
@@ -97,7 +97,7 @@
     }
     function update() {
       $$('button', dots).forEach(function (d, i) {
-        d.classList.toggle('is-filled', ($('textarea', fs[i]).value || '').trim().length > 0);
+        d.classList.toggle('is-filled', ($('textarea, select, input[data-field]', fs[i]).value || '').trim().length > 0);
         d.classList.toggle('is-current', i === cur);
         d.setAttribute('aria-current', i === cur ? 'step' : 'false');
       });
@@ -157,7 +157,7 @@
           var t = tabsSeen(c.dataset.requiresTabs), unlocked = t.seen >= t.total;
           c.disabled = !unlocked;
           if (!unlocked) { c.checked = false; st.checks[c.dataset.check] = false; }
-          var h = $('.gate-hint', a); if (h) h.textContent = unlocked ? '' : 'Buka semua komponen (' + t.seen + '/' + t.total + ') untuk mengaktifkan centang.';
+          var h = $('.gate-hint', a); if (h) h.textContent = unlocked ? '' : 'Buka semua bagian ringkasan (' + t.seen + '/' + t.total + ') untuk mengaktifkan centang.';
         }
         ok = !!st.checks[c.dataset.check];
       }
@@ -167,7 +167,7 @@
     });
     var cc = $('#cardCount'); if (cc) cc.textContent = 'Kartu terpilih: ' + cardsOn();
     steppers.forEach(function (x) { x.update(); });
-    $$('.field').forEach(function (f) { f.classList.toggle('is-filled', ($('textarea', f).value || '').trim().length > 0); });
+    $$('.field').forEach(function (f) { f.classList.toggle('is-filled', ($('textarea, select, input[data-field]', f).value || '').trim().length > 0); });
 
     var total = acts.length, pct = Math.round(done / total * 100), all = done === total;
     $('#progText').textContent = 'Progres Modul ' + M.id + ': ' + done + ' dari ' + total + ' aktivitas';
@@ -175,6 +175,7 @@
     $('#progFill').style.width = pct + '%';
     $('#progBar').setAttribute('aria-valuenow', pct);
 
+    var closing = $('#closing'); if (closing) closing.hidden = !all;
     var box = $('#complete'), btn = $('#doneBtn');
     if (!all && st.done) { st.done = false; persist(); }
     box.classList.toggle('is-done', st.done);
@@ -212,7 +213,60 @@
   }
 
   /* ---- Pengingat isian dari modul lain ---- */
-  $$('[data-recall]').forEach(function (el) { el.textContent = getVal(el.dataset.recall) || el.dataset.empty; });
+  function refreshRecall() { $$('[data-recall]').forEach(function (el) { el.textContent = getVal(el.dataset.recall) || el.dataset.empty; }); }
+  refreshRecall();
+  document.addEventListener('input', function () { setTimeout(refreshRecall, 450); });   // ikut berubah saat isian diperbarui di sesi yang sama
+
+  /* ---- Video edukasi: embed YouTube dimuat saat tombol ditekan ---- */
+  var vb = $('#videoBox'), vp = $('#videoPlay');
+  if (vb && vp) {
+    var vimg = $('img', vp); if (vimg) vimg.addEventListener('error', function () { vimg.remove(); });
+    vp.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube.com/embed/' + vb.dataset.yt + '?autoplay=1&rel=0';
+      f.title = 'Hope Theory – Make Your Life Better';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      vb.replaceChild(f, vp);
+    });
+  }
+  $$('[data-start-ws]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var t = $(a.getAttribute('href')); if (!t) return;
+      e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      var ta = $('textarea', t); if (ta) setTimeout(function () { ta.focus({ preventScroll: true }); }, 450);
+    });
+  });
+
+  /* ---- Mode ringkas: satu aktivitas terbuka dalam satu waktu ---- */
+  if ($('[data-accordion]')) {
+    render();
+    var actEls = $$('.act');
+    var actOf = function (id) { return $('.act[data-act="' + id + '"]'); };
+    actEls.forEach(function (a) {
+      var tg = document.createElement('button'); tg.type = 'button'; tg.className = 'act__toggle';
+      $('.block__top', a).insertBefore(tg, $('.status', a));
+      tg.addEventListener('click', function () { setOpen(a, a.classList.contains('is-collapsed')); });
+      $('h2', a).addEventListener('click', function () { if (a.classList.contains('is-collapsed')) setOpen(a, true); });
+    });
+    function setOpen(a, open) {
+      a.classList.toggle('is-collapsed', !open);
+      var tg = $('.act__toggle', a); tg.textContent = open ? 'Tutup' : 'Buka'; tg.setAttribute('aria-expanded', open);
+    }
+    function openOnly(a, scroll) {
+      actEls.forEach(function (x) { setOpen(x, x === a); });
+      if (scroll) setTimeout(function () { a.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30);
+    }
+    function firstTodo() { return actEls.filter(function (a) { return !a.classList.contains('is-done'); })[0] || null; }
+    var hashAct = location.hash && $(location.hash) && $(location.hash).closest('.act');
+    var start = hashAct || firstTodo();
+    actEls.forEach(function (x) { setOpen(x, x === start); });
+    if (hashAct) setTimeout(function () { hashAct.scrollIntoView({ block: 'start' }); }, 50);
+    $$('a[href^="#"]:not([data-start-ws])').forEach(function (l) {
+      l.addEventListener('click', function (e) { var h = l.getAttribute('href'); if (h.length < 2) return; var t = $(h), a = t && t.closest('.act'); if (a) { e.preventDefault(); openOnly(a, true); } });
+    });
+  }
 
   render();
   if (!persist()) setStatus('Penyimpanan browser tidak tersedia, isianmu tidak akan tersimpan.');

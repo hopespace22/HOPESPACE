@@ -125,10 +125,10 @@
   function modState(i) { var s = load('hopespace_modul' + i) || {}; s.fields = s.fields || {}; s.checks = s.checks || {}; return s; }
   function pending() {
     var RULES = {
-      1: { c: ['a1', 'a2'], f: ['h1', 'h2', 'h3', 'h4'] },
-      2: { c: [], f: ['s1', 's2', 's3', 's4', 's5', 's6', 's7', 'p1', 'p2', 'p3', 'p4', 'p5', 'p6'] },
-      3: { c: ['c1'], f: ['g1', 'g2', 'g3', 'g4', 'g5', 'c3'], cards: true },
-      4: { c: ['d1'], f: ['d2', 'd3', 'd4', 'd5', 'd6', 'd7', 'd8', 't1', 't2', 't3', 't4', 't5', 't6', 'r1', 'r2', 'r3', 'r4'] }
+      1: { c: ['a1', 'a2', 'a3'], f: ['h1', 'h2', 'h3', 'h4'] },
+      2: { c: ['b1', 'b2', 'b3'], f: ['sm1', 'sm2', 'sm3', 'sm4', 'sm5', 'sm6', 'sm7', 'pm1', 'pm2', 'pm3', 'pm4', 'pm5', 'pm6', 'pm7', 'pm8', 'pw1', 'pw2', 'pw3', 'pw4', 'pw5', 'pw6', 'pw7', 'pw8', 'pw9', 'pw10', 'pw11', 'ps1', 'ps2', 'ps3', 'ps4', 'ps5', 'ps6', 'ns1', 'ns2', 'ns3', 'ns4', 'ns5'] },
+      3: { c: ['c1', 'c2', 'c3'], f: ['g1', 'g2', 'g3', 'g4', 'g5', 'j1', 'j2', 'j3', 'j4', 'j5', 'j6', 'c3'], cards: true },
+      4: { c: ['d1'], f: ['d2', 'd3', 'd4', 'd5', 'd6', 'd7', 'd8', 't1', 't2', 't3', 't4', 't5', 't6', 'r5', 'r1', 'r2', 'r6', 'r7', 'r8', 'r3', 'r4'] },
     };
     var out = [];
     for (var i = 1; i <= 4; i++) {

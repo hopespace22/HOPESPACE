@@ -16,7 +16,8 @@
       runId: run.id, number: run.number, name: run.name || '',
       startedAt: run.startedAt, completedAt: run.completedAt,
       pre: run.pre.answers, post: run.post.answers,
-      reflection: run.reflection || {}, modules: mods
+      reflection: run.reflection || {}, modules: mods,
+      columns: window.HOPE_COLUMNS || []          // urutan + teks pertanyaan, agar sheet membuat kolom otomatis
     };
   }
 
